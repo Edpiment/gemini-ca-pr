@@ -1,0 +1,18 @@
+name: Gemini Code Assist Review
+
+on:
+  pull_request:
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Simulate Gemini Analysis
+        run: |
+          echo "🔍 Gemini Code Assist running..."
+          echo "❌ Issue 1: Hardcoded password detected"
+          echo "❌ Issue 2: Magic number used"
+          echo "⚠️ Security risk identified"
